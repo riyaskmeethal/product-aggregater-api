@@ -1,0 +1,5 @@
+host: :8080
+providers:
+  amazone: amazone.com
+  temu: temu.com
+  trendyol: trendyol.com
